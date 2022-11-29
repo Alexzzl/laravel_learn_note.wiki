@@ -20,3 +20,16 @@
 ```
 
 这里根据PSR-0和PSR-4规范定义了两个映射关系，即命名空间"App\\"对应目录"app/"和命名空间"Bpp\\"对应目录"bpp/"。在 PSR-4 规范下，假设创建一个app/User.php 文件，则该文件需要包含 App\User 类，也就是说当使用"$user = new \App\User()"语句实例化App\User 类时，autoload 会根据定义的 PSR-4规范到目录app/下查找 User.php 文件;在PSR-0规范下，则需要创建一个 bpp/Bpp/User.php 文件，而该文件中包含 Bpp\User 类。这里的区别就在于 PSR-4 规范的目录不需要添加命名空间"App"，而 PSR-0 规范的目录需要添加命名空间"Bpp"。
+
+# composer 命令行
+composer list 获取帮助信息
+composer init 以交互方式填写 composer.json 文件
+composer install 从当前目录下读取 composer.json 文件，处理依赖关系，并安装到 vendor 目录下
+composer update 获取依赖的最新版本，升级 composer.lock 文件
+composer require 添加新的依赖包到 composer.json 文件中并执行更新
+composer search 在当前项目中搜索依赖包
+composer show 列举所有可用的资源包
+composer validate 检测 composer.json 文件是否有效
+composer self-update 将 composer 工具更新到最新版本
+composer create-project 基于 commposer 创建一个新的项目
+composer dump-autuload 在添加新的类和目录映射时更新 autoloader
