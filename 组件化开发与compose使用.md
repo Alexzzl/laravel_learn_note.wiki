@@ -24,6 +24,8 @@
 
 这里根据PSR-0和PSR-4规范定义了两个映射关系，即命名空间"App\\"对应目录"app/"和命名空间"Bpp\\"对应目录"bpp/"。在 PSR-4 规范下，假设创建一个app/User.php 文件，则该文件需要包含 App\User 类，也就是说当使用"$user = new \App\User()"语句实例化App\User 类时，autoload 会根据定义的 PSR-4规范到目录app/下查找 User.php 文件;在PSR-0规范下，则需要创建一个 bpp/Bpp/User.php 文件，而该文件中包含 Bpp\User 类。这里的区别就在于 PSR-4 规范的目录不需要添加命名空间"App"，而 PSR-0 规范的目录需要添加命名空间"Bpp"。
 
+***
+
 # composer 命令行
 * composer list 获取帮助信息
 * composer init 以交互方式填写 composer.json 文件
